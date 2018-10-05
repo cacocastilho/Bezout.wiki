@@ -12,3 +12,4 @@ Google um dos que mais investi
 
 ## Notas 
 
+Pode ser confundido com _**Knowledge Graph**_
